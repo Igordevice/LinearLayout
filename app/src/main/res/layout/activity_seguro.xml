@@ -1,0 +1,116 @@
+
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".seguroActivity">
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="64dp"
+            android:text="Seguro xpto"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="32dp"
+            android:padding="15dp"
+            android:text="Serviços"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+            <ImageView
+                android:layout_width="68dp"
+                android:layout_height="68dp"
+                android:src="@drawable/baseline_android_24"
+                android:layout_gravity="center"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="18dp"
+                android:layout_weight="1"
+                android:background="#A38EC3"
+                android:gravity="center"
+                android:padding="16dp"
+                android:text="Automoveis" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="18dp"
+                android:layout_weight="1"
+                android:background="#A38EC3"
+                android:gravity="center"
+                android:padding="16dp"
+                android:text="Imoveis" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            android:textStyle="bold"
+            android:padding="16dp"
+            android:gravity="center"
+            android:text="Novidades"
+            android:textSize="16sp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#414447"
+            android:layout_margin="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:gravity="center"
+            android:text="Desconto de 5% ao assinar esse mês! "
+            android:textSize="16sp"/>
+        <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="#414447"
+        android:layout_margin="12dp"/>
+
+        <Button
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:text="Entrar em contato"
+         android:layout_margin="15dp"
+         android:padding="16dp"
+         android:layout_gravity="center"/>
+
+        </LinearLayout>
+    </ScrollView>
